@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "useColor": {
+      "type": "boolean",
+      "default": true,
+      "description": "Use colored console output"
+    },
+    "format": {
+      "type": "string",
+      "default": "{{timestamp}} <{{title}}> {{message}} ({{folder}}/{{file}}:{{line}} {{method}})",
+      "description": "Custom format for log messages"
+    },
+    "overwriteConsoleMethods": {
+      "type": "boolean",
+      "default": true,
+      "description": "Overwrite Node.js console methods for all modules"
+    },
+    "overwriteBrowserMethods": {
+      "type": "boolean",
+      "default": false,
+      "description": "Overwrite browser console methods"
+    },
+    "echoModuleNotifications": {
+      "oneOf": [
+        {
+          "type": "string",
+          "enum": ["notification", "payload"]
+        },
+        {
+          "type": "boolean",
+          "const": false
+        }
+      ],
+      "default": "notification",
+      "description": "Print module notifications; payload includes notification payload data"
+    },
+    "echoErrors": {
+      "type": "boolean",
+      "default": true,
+      "description": "Print browser errors in the Node.js console"
+    },
+    "dateformat": {
+      "type": "string",
+      "default": "yyyy-mm-dd'T'HH:MM:ss",
+      "description": "Timestamp format"
+    },
+    "ignoreModules": {
+      "type": "array",
+      "default": ["calendar", "newsfeed", "clock"],
+      "items": {
+        "type": "string"
+      },
+      "description": "Module names whose notifications should not be echoed"
+    },
+    "maxEntries": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 100,
+      "description": "Maximum number of log entries shown in the on-screen view"
+    },
+    "demoNoise": {
+      "type": "boolean",
+      "default": false,
+      "description": "Periodically emit sample log messages for demo and testing"
+    }
+  }
+}
