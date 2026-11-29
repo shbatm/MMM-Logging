@@ -14,8 +14,7 @@ export default defineConfig([
         ...globals.node,
       },
     },
-    plugins: { js, stylistic },
-    extends: ['js/recommended', stylistic.configs.recommended],
+    extends: [js.configs.recommended, stylistic.configs.recommended],
   },
   { files: ['**/*.md'], plugins: { markdown }, language: 'markdown/gfm', extends: ['markdown/recommended'] },
 ])
