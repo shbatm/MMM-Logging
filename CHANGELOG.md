@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.2.0](https://github.com/shbatm/MMM-Logging/compare/v1.1.0...v1.2.0) (2026-11-29)
+
+### Added
+
+* **config:** add module config schema ([7208864](https://github.com/shbatm/MMM-Logging/commit/7208864045d7b477b4c77ada98cea9ec09fb30a7))
+
+### Chores
+
+* add prettier as a devDependency ([734872b](https://github.com/shbatm/MMM-Logging/commit/734872bc5f1fc7de440fc214445facf9f9a976d7))
+* also lint .mjs ([42acc41](https://github.com/shbatm/MMM-Logging/commit/42acc410c372c26c9a8fee036342ec9ed9971c60))
+* convert changelog config to mjs ([7304e20](https://github.com/shbatm/MMM-Logging/commit/7304e20d87b89fac89d177a1fb2858922c5f0f0d))
+* simplify eslint config ([f17a163](https://github.com/shbatm/MMM-Logging/commit/f17a163cd83bfddf865bb7edace95a9351628b8d))
+* update devDependencies ([69cc045](https://github.com/shbatm/MMM-Logging/commit/69cc0455f7d00ab486ea15e65ea92d59e3f8b24f))
+
 ## [1.1.0](https://github.com/shbatm/MMM-Logging/compare/v1.0.5...v1.1.0) (2026-09-30)
 
 ### Added
