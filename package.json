@@ -40,7 +40,7 @@
   "homepage": "https://github.com/shbatm/MMM-Logging#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@eslint/markdown": "^9.0.0",
+    "@eslint/markdown": "^9.1.0",
     "@stylistic/eslint-plugin": "^6.0.1",
     "commit-and-tag-version": "^13.5.0",
     "cspell": "^10.6.0",
