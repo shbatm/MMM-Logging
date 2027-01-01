@@ -47,7 +47,7 @@
     "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "simple-git-hooks": "^2.14.0"
   },
   "allowScripts": {
